@@ -1,4 +1,4 @@
-package dev.kd.order_service;
+package dev.kd.order;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
